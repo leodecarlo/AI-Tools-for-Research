@@ -22,4 +22,4 @@ Object Oriented Harness Builder for Science. A lightweight research harness buil
 
 ### [Plugins for Mathematical Physics and Scientific Computing](./docs/Plugins-for-Mathematical-Physics-and-Scientific-Computing/README.md)
 
-Three research plugins for finite-element methods and Firedrake, incompatible elasticity, and Schrödinger wave-function ensembles.
+Four plugins for finite-element methods and Firedrake, incompatible elasticity, Schrödinger wave-function ensembles, and converting handwritten Rnote pages to LaTeX. [Read the Rnote to LaTeX guide](./docs/Plugins-for-Mathematical-Physics-and-Scientific-Computing/rnote-to-latex/README.md).
