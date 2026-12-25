@@ -14,10 +14,10 @@ Two plugins that let you consult Antigravity from Codex and OpenAI from Antigrav
 
 ## Private projects
 
-### Object-Oriented Harness Builder
+### [Object-Oriented Harness Builder](https://github.com/AI-Tools-for-Research/Object-Oriented-Harness-Builder)
 
 Object Oriented Harness Builder for Science. A lightweight research harness builder for collaborative interactions between researchers and AI agents.
 
-### Plugins for Mathematical Physics and Scientific Computing
+### [Plugins for Mathematical Physics and Scientific Computing](https://github.com/AI-Tools-for-Research/Plugins-for-Mathematical-Physics-and-Scientific-Computing)
 
 Three research plugins for finite-element methods and Firedrake, incompatible elasticity, and Schrödinger wave-function ensembles.
