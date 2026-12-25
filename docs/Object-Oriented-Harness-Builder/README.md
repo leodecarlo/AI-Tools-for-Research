@@ -1,4 +1,4 @@
-[← All four projects](https://github.com/leodecarlo/AI-Tools-for-Research#readme)
+[← All projects](https://github.com/leodecarlo/AI-Tools-for-Research#readme)
 
 # Object Oriented Harness Builder for Science
 

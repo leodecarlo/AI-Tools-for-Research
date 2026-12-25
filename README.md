@@ -1,6 +1,6 @@
 # AI Tools for Research
 
-[AI Tools for Research](https://github.com/orgs/AI-Tools-for-Research/repositories) is the GitHub organization that hosts the four projects listed here. Its tools help researchers develop and check mathematical proofs, review scientific code, and compare answers from different AI models.
+[AI Tools for Research](https://github.com/orgs/AI-Tools-for-Research/repositories) hosts tools for developing and checking mathematical proofs, reviewing scientific code, comparing AI models and turning handwritten notes into LaTeX.
 
 ## Public projects
 
@@ -12,6 +12,10 @@ Helper Math Computing is an AI skill for developing proofs, algorithms, and scie
 
 Two plugins that let you consult Antigravity from Codex and OpenAI from Antigravity for independent checks in any area of research.
 
+### [Rnote to LaTeX Plugin](https://github.com/AI-Tools-for-Research/Rnote-to-LaTeX-Plugin)
+
+Convert handwritten Rnote pages into editable LaTeX, including equations and TikZ diagrams, in Codex, Antigravity or ChatGPT. The plugin can also compile a PDF when a TeX engine is available.
+
 ## Projects with private code
 
 Anyone can read these project READMEs. Access to source files and downloads is limited to collaborators.
@@ -22,4 +26,4 @@ Object Oriented Harness Builder for Science. A lightweight research harness buil
 
 ### [Plugins for Mathematical Physics and Scientific Computing](./docs/Plugins-for-Mathematical-Physics-and-Scientific-Computing/README.md)
 
-Four plugins for finite-element methods and Firedrake, incompatible elasticity, Schrödinger wave-function ensembles, and converting handwritten Rnote pages to LaTeX. [Read the Rnote to LaTeX guide](./docs/Plugins-for-Mathematical-Physics-and-Scientific-Computing/rnote-to-latex/README.md).
+Three plugins for finite-element methods and Firedrake, incompatible elasticity, and Schrödinger wave-function ensembles.

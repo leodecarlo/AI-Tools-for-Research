@@ -1,4 +1,4 @@
-[← All four projects](https://github.com/leodecarlo/AI-Tools-for-Research#readme) · [Scientific computing plugins](../README.md)
+[← All projects](https://github.com/leodecarlo/AI-Tools-for-Research#readme) · [Public plugin repository](https://github.com/AI-Tools-for-Research/Rnote-to-LaTeX-Plugin)
 
 # Rnote to LaTeX
 
@@ -14,14 +14,11 @@ An exercise and its supplied solution share a page when the layout has room for 
 
 ## Get the plugin
 
-The plugin files are available to collaborators in the private scientific computing repository. Use its `plugins/rnote-to-latex` folder for the installation steps below.
+[Download the source ZIP](https://github.com/AI-Tools-for-Research/Rnote-to-LaTeX-Plugin/archive/refs/heads/main.zip) and rename the extracted directory to `rnote-to-latex`, or clone it with Git.
 
-<details>
-<summary>For collaborators with repository access</summary>
-
-[Open the plugin folder](https://github.com/AI-Tools-for-Research/Plugins-for-Mathematical-Physics-and-Scientific-Computing/tree/main/plugins/rnote-to-latex)
-
-</details>
+```sh
+git clone https://github.com/AI-Tools-for-Research/Rnote-to-LaTeX-Plugin.git rnote-to-latex
+```
 
 ## Requirements
 
@@ -33,36 +30,20 @@ The plugin files are available to collaborators in the private scientific comput
 
 ## Install in Codex
 
-Extract the ZIP. To use the portable skill in one workspace, copy the complete `skills/rnote-to-latex` directory into `<workspace>/.agents/skills/`, then start a new session and select `$rnote-to-latex`.
-
-To install it as a plugin, extract the package to `plugins/rnote-to-latex/` inside a local marketplace folder. Set the marketplace entry in that folder's `.agents/plugins/marketplace.json`, merging it with any existing entries.
-
-```json
-{
-  "name": "rnote-workflows",
-  "plugins": [
-    {
-      "name": "rnote-to-latex",
-      "source": { "source": "local", "path": "./plugins/rnote-to-latex" },
-      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
-      "category": "Productivity"
-    }
-  ]
-}
-```
-
-From the marketplace folder, run the following in a Codex CLI version with `plugin add`. You can also install **Rnote to LaTeX** from the desktop app's Plugins browser after registering the marketplace.
+Run these commands in a Codex CLI version that supports `plugin add`.
 
 ```sh
-codex plugin marketplace add .
+codex plugin marketplace add https://github.com/AI-Tools-for-Research/Rnote-to-LaTeX-Plugin.git
 codex plugin add rnote-to-latex@rnote-workflows
 ```
+
+To use just the portable skill in one workspace, copy the complete `skills/rnote-to-latex` directory into `<workspace>/.agents/skills/`, then start a new session and select `$rnote-to-latex`.
 
 Open a new local conversation and choose **Rnote to LaTeX**. [OpenAI plugin packaging guide](https://developers.openai.com/plugins/build/plugins)
 
 ## Use in ChatGPT online
 
-Select **Rnote to LaTeX** in a chat with file uploads and Python enabled. Attach the `.rnote` file or put it in a ZIP if the uploader does not accept its extension. If the session cannot render the attachment, export that note from Rnote as page images and attach those. Online PDF compilation requires a TeX engine in the session. [Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
+If you have the plugin in your account, select **Rnote to LaTeX** in a chat with file uploads and Python enabled. Attach the `.rnote` file or put it in a ZIP if the uploader does not accept its extension. If the session cannot render the attachment, export that note from Rnote as page images and attach those. Online PDF compilation requires a TeX engine in the session. [Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
 
 ## Install in Antigravity
 
