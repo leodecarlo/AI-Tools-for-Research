@@ -10,7 +10,7 @@ The plugin is listed as **Rnote to LaTeX** and its ID is `rnote-to-latex`.
 
 The LaTeX and PDF preserve the original language, page orientation, wording, suggestions, formulas, calculations, units, and notation. The workflow corrects obvious spelling typos and clear scientific mistakes directly and recreates the diagrams in TikZ. The deliverables contain the source material with those corrections, free of editorial notes or correction summaries. You can specify a different language or orientation, a destination, or a page range.
 
-An exercise and its supplied solution share a page when the layout has room for both at a comfortable reading size.
+An exercise and its supplied solution share a page only when both fit comfortably at 13 pt or larger. Otherwise the solution starts on a new page.
 
 ## Get the plugin
 
