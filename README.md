@@ -1,6 +1,6 @@
 # AI Tools for Research
 
-[AI Tools for Research](https://github.com/AI-Tools-for-Research) is the GitHub organization that hosts the four projects listed here. Its tools help researchers develop and check mathematical proofs, review scientific code, and compare answers from different AI models.
+[AI Tools for Research](https://github.com/orgs/AI-Tools-for-Research/repositories) is the GitHub organization that hosts the four projects listed here. Its tools help researchers develop and check mathematical proofs, review scientific code, and compare answers from different AI models.
 
 ## Public projects
 
