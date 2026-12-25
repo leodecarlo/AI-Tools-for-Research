@@ -12,12 +12,14 @@ Helper Math Computing is an AI skill for developing proofs, algorithms, and scie
 
 Two plugins that let you consult Antigravity from Codex and OpenAI from Antigravity for independent checks in any area of research.
 
-## Private projects
+## Projects with private code
 
-### [Object-Oriented Harness Builder](https://github.com/AI-Tools-for-Research/Object-Oriented-Harness-Builder)
+Anyone can read these project READMEs. Access to source files and downloads is limited to collaborators.
+
+### [Object-Oriented Harness Builder](./docs/Object-Oriented-Harness-Builder/README.md)
 
 Object Oriented Harness Builder for Science. A lightweight research harness builder for collaborative interactions between researchers and AI agents.
 
-### [Plugins for Mathematical Physics and Scientific Computing](https://github.com/AI-Tools-for-Research/Plugins-for-Mathematical-Physics-and-Scientific-Computing)
+### [Plugins for Mathematical Physics and Scientific Computing](./docs/Plugins-for-Mathematical-Physics-and-Scientific-Computing/README.md)
 
 Three research plugins for finite-element methods and Firedrake, incompatible elasticity, and Schrödinger wave-function ensembles.
