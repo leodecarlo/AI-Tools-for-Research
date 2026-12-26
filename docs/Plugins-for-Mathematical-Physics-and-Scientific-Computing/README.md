@@ -20,5 +20,3 @@ These plugins help researchers develop mathematical models and check numerical i
 | **Sch. Ensemble Analyst** | Develops and checks calculations for Schrödinger wave-function ensemble. |
 
 Collaborators can download these three plugins from the initial release in the private repository.
-
-[Rnote to LaTeX](https://github.com/AI-Tools-for-Research/Rnote-to-LaTeX-Plugin) now has its own public repository.
