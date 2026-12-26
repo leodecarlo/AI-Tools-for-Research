@@ -14,7 +14,9 @@ Two plugins that let you consult Antigravity from Codex and OpenAI from Antigrav
 
 ### [Rnote to LaTeX Plugin](https://github.com/AI-Tools-for-Research/Rnote-to-LaTeX-Plugin)
 
-Convert handwritten Rnote pages into editable LaTeX, including equations and TikZ diagrams, in Codex, Antigravity or ChatGPT. The plugin can also compile a PDF when a TeX engine is available.
+This standalone plugin for Codex, Antigravity and ChatGPT converts handwritten Rnote pages into editable LaTeX, including equations and TikZ diagrams. It can also compile a PDF when a TeX engine is available.
+
+[Installation and usage guide](./docs/Rnote-to-LaTeX-Plugin/README.md)
 
 ## Projects with private code
 
