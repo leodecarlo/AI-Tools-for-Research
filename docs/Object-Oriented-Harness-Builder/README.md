@@ -18,7 +18,7 @@ Object Oriented Harness Builder is a plugin for constructive collaboration betwe
 
 **You lead the research.** You set the goal, choose the standards for your field and decide which changes to keep. Agents document their work so you can review what they tried, what failed and what evidence led them to change course.
 
-**Agents take particular care to uphold scientific integrity.** They report findings even when they contradict expectations, disclose assumptions and approximations, and explain what remains uncertain.
+**Scientific integrity.** Thes system of registering attempts and failure plus guardrails help to promote report findings even when they contradict expectations, disclose assumptions and approximations, and explain what remains uncertain.
 
 > **`AI-App`** is a placeholder for the application you use, such as **Claude Code**, **Antigravity** or **Codex**. An **agent** is an assistant working inside `AI-App`. The `AGENTS.md` file tells those agents how to work on your project.
 
