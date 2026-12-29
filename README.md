@@ -10,7 +10,7 @@ Helper Math Computing is an AI skill for developing proofs, algorithms, and scie
 
 ### [Model-Connectors-for-Research](https://github.com/AI-Tools-for-Research/Model-Connectors-for-Research)
 
-Two plugins that let you consult Antigravity from Codex and OpenAI from Antigravity for independent checks in any area of research.
+Two plugins that let you consult Antigravity from Codex and Codex from Antigravity for independent checks in any area of research.
 
 ### [Rnote to LaTeX Plugin](https://github.com/AI-Tools-for-Research/Rnote-to-LaTeX-Plugin)
 
